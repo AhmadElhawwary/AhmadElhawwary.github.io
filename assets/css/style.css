@@ -868,3 +868,14 @@ html:not(.js) .sphere { display: none; }
 .card:hover .viz-sn__a { transform: translateX(4px); }
 .viz-sn__score { position: absolute; bottom: 0.9rem; left: 1rem; font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); }
 .viz-sn__score b { color: var(--lime); }
+
+/* FlakeHunter card */
+.viz--flakehunter { background: radial-gradient(80% 90% at 20% 20%, rgba(182, 255, 59, 0.10), transparent 60%), #0d0f12; }
+.viz-fh__rows { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem 0.8rem; align-items: center; width: min(88%, 340px); margin-bottom: 1.4rem; }
+.viz-fh__label { font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); }
+.viz-fh__dots { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
+.viz-fh__dots i { display: block; aspect-ratio: 1; border-radius: 3px; background: rgba(182, 255, 59, 0.55); transition: transform 0.4s var(--ease); }
+.viz-fh__dots i.f { background: rgba(255, 92, 92, 0.75); }
+.card:hover .viz-fh__dots i.f { transform: scale(1.25); }
+.viz-fh__req { position: absolute; bottom: 0.9rem; left: 1rem; font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); }
+.viz-fh__req b { color: var(--lime); }
