@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmad Elhawwary | Software Engineer</title>
+  <meta name="description" content="Ahmad Elhawwary, software engineer in Cairo. Building FULK, an Arabic adaptive learning web app, at IG Tech. QA automation, Python, Django and applied AI.">
+  <meta name="theme-color" content="#05070a">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Ahmad Elhawwary | Software Engineer">
+  <meta property="og:description" content="Software engineer in Cairo. Full-stack web, QA automation and applied AI.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function (d) {
+      var c = d.documentElement.classList;
+      c.add('js');
+      if (!window.matchMedia || !matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('motion');
+      // Safety net: if the scripts never start, show the page anyway.
+      setTimeout(function () { if (!window.__portfolioReady) { c.remove('motion'); c.add('fallback'); } }, 5000);
+    })(document);
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 300 80" fill="none">
+        <path class="loader__path" pathLength="1" d="M8 72 L30 8 L52 72 M16 48 H44" />
+        <path class="loader__path" pathLength="1" d="M66 8 V72 M66 40 H106 M106 8 V72" />
+        <path class="loader__path" pathLength="1" d="M122 72 V8 L144 44 L166 8 V72" />
+        <path class="loader__path" pathLength="1" d="M182 72 L204 8 L226 72 M190 48 H218" />
+        <path class="loader__path" pathLength="1" d="M242 8 V72 H262 Q292 72 292 40 Q292 8 262 8 Z" />
+      </svg>
+      <div class="loader__count"><span class="loader__num">0</span><span class="loader__pct">%</span></div>
+      <div class="loader__bar"><span></span></div>
+      <p class="loader__line">booting portfolio<span class="blink">_</span></p>
+    </div>
+    <div class="loader__panels"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><div class="cursor__ring-inner"><span class="cursor__label"></span></div></div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" data-nav>
+    <a href="#top" class="nav__logo" aria-label="Ahmad Elhawwary, back to top" data-magnetic>
+      <span class="nav__logo-mark">Ahmad</span>
+      <span class="nav__logo-text" data-scramble-hover>elhawwary.dev</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#about" data-scramble-hover>About</a>
+      <a href="#work" data-scramble-hover>Work</a>
+      <a href="#experience" data-scramble-hover>Experience</a>
+      <a href="#skills" data-scramble-hover>Skills</a>
+      <a href="#contact" data-scramble-hover>Contact</a>
+    </nav>
+    <a class="btn btn--small nav__cta" href="assets/Ahmad_Elhawwary_Resume.pdf" target="_blank" rel="noopener" data-magnetic>
+      <span>Resume</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+    </a>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden data-lenis-prevent>
+    <nav aria-label="Mobile">
+      <a href="#about"><span class="menu__num">01</span>About</a>
+      <a href="#work"><span class="menu__num">02</span>Work</a>
+      <a href="#experience"><span class="menu__num">03</span>Experience</a>
+      <a href="#skills"><span class="menu__num">04</span>Skills</a>
+      <a href="#contact"><span class="menu__num">05</span>Contact</a>
+      <a href="assets/Ahmad_Elhawwary_Resume.pdf" target="_blank" rel="noopener"><span class="menu__num">↗</span>Resume</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero__gl" aria-hidden="true"></canvas>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-hero-fade>
+          <span class="pulse" aria-hidden="true"></span>
+          Building FULK at IG Tech
+        </p>
+        <h1 class="hero__title" id="hero-title" aria-label="Ahmad Elhawwary">
+          <span class="hero__line" aria-hidden="true"><span class="hero__word" data-split>Ahmad</span></span>
+          <span class="hero__line hero__line--outline" aria-hidden="true"><span class="hero__word" data-split>Elhawwary</span></span>
+        </h1>
+        <div class="hero__role" data-hero-fade>
+          <span class="hero__prompt" aria-hidden="true">&gt;</span>
+          <span class="sr-only">Software engineer, QA automation engineer and AI and ML engineer.</span>
+          <span class="hero__role-text" aria-hidden="true" data-roles='["Software Engineer","QA Automation Engineer","AI / ML Engineer","Full-Stack Developer"]'>Software Engineer</span>
+          <span class="caret" aria-hidden="true"></span>
+        </div>
+        <p class="hero__lede" data-hero-fade>
+          I build web products end to end, automate the tests that keep them honest,
+          and wire in AI where it earns its place. Based in Cairo, open to remote work and relocation.
+        </p>
+        <div class="hero__cta" data-hero-fade>
+          <a class="btn btn--primary" href="#work" data-magnetic data-cursor="Go">
+            <span>See my work</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact" data-magnetic data-cursor="Hi">
+            <span>Get in touch</span>
+          </a>
+        </div>
+        <ul class="hero__links" data-hero-fade aria-label="Profiles">
+          <li><a href="https://github.com/AhmadElhawwary" target="_blank" rel="noopener" data-scramble-hover>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ahmad-elhawwary" target="_blank" rel="noopener" data-scramble-hover>LinkedIn</a></li>
+          <li><a href="assets/Ahmad_Elhawwary_Resume.pdf" target="_blank" rel="noopener" data-scramble-hover>Resume</a></li>
+        </ul>
+      </div>
+      <div class="hero__meta" data-hero-fade aria-hidden="true">
+        <span>30.0444° N, 31.2357° E</span>
+        <span class="hero__scroll">Scroll <i></i></span>
+        <span>Cairo · <span data-clock>--:--</span></span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="band" aria-hidden="true">
+      <div class="band__track" data-marquee>
+        <span>Python</span><b>✦</b><span>Django</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Test Automation</span><b>✦</b><span>LLM Integration</span><b>✦</b><span>CI/CD</span><b>✦</b><span>Arabic RTL UI</span><b>✦</b><span>Java</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Docker</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 class="section__title" id="about-title" data-reveal-title>About</h2>
+      </div>
+      <p class="about__statement" data-scrub-words>
+        I'm Ahmad, a software engineer from Cairo University's Faculty of Computers and AI.
+        Right now I build FULK, an Arabic, right-to-left learning app for primary school children,
+        from the admin tools to the AI content pipeline. Before that I spent a summer at Siemens EDA
+        automating QA regression work in Python. I like software that is fast, tested and
+        kind to the people using it.
+      </p>
+      <div class="about__grid">
+        <div class="stat" data-tilt>
+          <span class="stat__num"><span aria-hidden="true" data-count="700" data-suffix="+">700+</span><span class="sr-only">700+</span></span>
+          <span class="stat__label">test cases automated in a CI/CD pipeline at Siemens EDA</span>
+        </div>
+        <div class="stat" data-tilt>
+          <span class="stat__num"><span aria-hidden="true" data-count="50" data-prefix="&gt;" data-suffix="%">&gt;50%</span><span class="sr-only">More than 50%</span></span>
+          <span class="stat__label">less manual triage time from that automation</span>
+        </div>
+        <div class="stat" data-tilt>
+          <span class="stat__num"><span aria-hidden="true" data-count="10" data-suffix="+">10+</span><span class="sr-only">10+</span></span>
+          <span class="stat__label">QA engineers in Egypt and Canada using my PyQt5 tool</span>
+        </div>
+        <div class="stat" data-tilt>
+          <span class="stat__num"><span aria-hidden="true" data-count="100" data-suffix="+">100+</span><span class="sr-only">100+</span></span>
+          <span class="stat__label">problems solved on Codeforces, and 100+ more on Virtual Judge</span>
+        </div>
+      </div>
+      <div class="edu" data-reveal>
+        <div class="edu__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M4 18 24 8l20 10-20 10L4 18Z"/><path d="M12 22v10c0 3 5.5 6 12 6s12-3 12-6V22"/><path d="M44 18v12"/></svg>
+        </div>
+        <div>
+          <p class="edu__title">B.Sc. in Software Engineering</p>
+          <p class="edu__sub">Faculty of Computers and Artificial Intelligence, Cairo University</p>
+        </div>
+        <p class="edu__meta">Class of 2026<br>GPA 3.19 / 4.0</p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__intro section">
+        <div class="section__head">
+          <span class="section__num">02</span>
+          <h2 class="section__title" id="work-title" data-reveal-title>Selected work</h2>
+        </div>
+        <p class="work__hint" aria-hidden="true">Keep scrolling <span>→</span></p>
+      </div>
+      <div class="work__pin">
+        <div class="work__counter" aria-hidden="true">
+          <span class="work__count"><span data-rail-idx>01</span> / 07</span>
+          <span class="work__bar"><i></i></span>
+        </div>
+        <div class="work__track">
+          <!-- FULK -->
+          <article class="card card--fulk" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--fulk">
+                <div class="viz-fulk__window">
+                  <div class="viz-fulk__bar"><i></i><i></i><i></i></div>
+                  <div class="viz-fulk__body" dir="rtl" lang="ar">
+                    <span class="viz-fulk__ar">فلك</span>
+                    <div class="viz-fulk__path">
+                      <span class="node done">١</span><span class="edge"></span>
+                      <span class="node done">٢</span><span class="edge"></span>
+                      <span class="node now">٣</span><span class="edge"></span>
+                      <span class="node">٤</span>
+                    </div>
+                    <div class="viz-fulk__bars"><i style="--w:86%"></i><i style="--w:54%"></i><i style="--w:72%"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">01</span><span class="card__tag">IG Tech · 2026 – now</span></div>
+              <h3 class="card__title">FULK</h3>
+              <p class="card__desc">
+                An Arabic, right-to-left adaptive learning web app for primary school students that follows a home tutor's method:
+                a diagnostic test per unit, targeted explanations, extra practice on weak skills, then a final test.
+                I built it end to end, including an admin pipeline that turns school textbooks into lessons and question banks
+                with LLM drafting, cross-checks across models and human review.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>TypeScript</li><li>Claude API</li><li>Clerk auth</li><li>RTL UI</li><li>On-device TTS</li><li>Tailscale Funnel</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/FULK" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- TicketHold -->
+          <article class="card card--tickethold" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--tickethold">
+                <div class="viz-th__seats">
+                  <span class="sold"></span><span class="sold"></span><span></span><span class="held"></span><span></span><span class="sold"></span><span></span><span></span>
+                  <span></span><span class="sold"></span><span class="sold"></span><span></span><span></span><span class="held"></span><span class="sold"></span><span></span>
+                  <span class="sold"></span><span></span><span></span><span class="sold"></span><span class="sold"></span><span></span><span></span><span class="sold"></span>
+                </div>
+                <code class="viz-th__req">600 buyers · 50 seats · <b>0</b> sold twice</code>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">02</span><span class="card__tag">System design · 2026</span></div>
+              <h3 class="card__title">TicketHold</h3>
+              <p class="card__desc">
+                An event ticketing backend where a seat can never be sold twice and a buyer is never charged twice, even under a
+                flash sale. Seat holds use ordered row locks and a conditional update, payments are idempotent, and confirmation
+                emails go through a transactional outbox with retries. Load-tested with 600 buyers racing for 50 seats.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Django</li><li>PostgreSQL</li><li>Redis</li><li>Outbox pattern</li><li>Prometheus</li><li>Docker</li><li>GitHub Actions</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/tickethold" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- Medify -->
+          <article class="card card--medify" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--medify">
+                <svg class="viz-ecg" viewBox="0 0 400 120" preserveAspectRatio="none">
+                  <path d="M0 60 H90 L105 60 L115 30 L128 98 L140 12 L152 76 L162 60 H250 L262 60 L272 40 L284 86 L294 60 H400"/>
+                </svg>
+                <div class="viz-medify__chat">
+                  <span class="bubble">symptoms: fever, cough, 3 days</span>
+                  <span class="bubble bubble--ai">structured report ready ✓</span>
+                </div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">03</span><span class="card__tag">Capstone · 2026</span></div>
+              <h3 class="card__title">Medify</h3>
+              <p class="card__desc">
+                A SaaS platform that generates websites for healthcare providers. I built its AI diagnosis assistant on a Phi-3 model
+                fine-tuned on the MIMIC-IV clinical dataset, served through 20+ Django REST endpoints, with a pipeline that turns
+                patient conversations into structured clinical reports.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Python</li><li>Django REST</li><li>Phi-3 fine-tuning</li><li>MIMIC-IV</li><li>NLP</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/Graduation-Project" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- Siemens tool -->
+          <article class="card card--siemens" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--tests">
+                <div class="viz-tests__grid"></div>
+                <div class="viz-tests__legend"><span class="pass">pass</span><span class="fail">fail</span><span class="heal">self-healed</span></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">04</span><span class="card__tag">Siemens EDA · 2025</span></div>
+              <h3 class="card__title">QA failure tooling</h3>
+              <p class="card__desc">
+                During my internship I automated Python regression workflows across 700+ test cases, shipped a PyQt5 failure-analysis
+                tool used by 10+ QA engineers, and built a Squish failure dashboard with one-click self-healing fixes.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Python</li><li>PyQt5</li><li>Squish</li><li>CI/CD</li><li>Regression testing</li>
+              </ul>
+              <p class="card__note">Internal Siemens tooling, so the code isn't public.</p>
+            </div>
+          </article>
+
+          <!-- Trash classifier -->
+          <article class="card card--ml" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--ml">
+                <svg viewBox="0 0 300 200" class="viz-ml__plot">
+                  <path class="viz-ml__boundary" d="M20 170 C 90 150, 120 60, 280 30"/>
+                </svg>
+                <div class="viz-ml__dots"></div>
+                <span class="viz-ml__acc">97%<small>validation accuracy</small></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">05</span><span class="card__tag">Machine learning</span></div>
+              <h3 class="card__title">Trash Classification Engine</h3>
+              <p class="card__desc">
+                SVM and KNN classifiers for waste types such as paper and cardboard, with a full preprocessing and
+                feature-engineering pipeline. Benchmarked both and reached 97% validation accuracy after hyperparameter tuning.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Python</li><li>scikit-learn</li><li>SVM</li><li>KNN</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/MACHINE_LEARNING/tree/HEAD/trashclassifier" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- EventPlanner -->
+          <article class="card card--event" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--event">
+                <div class="viz-event__cal">
+                  <span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span>
+                  <span></span><span class="on"></span><span></span><span></span><span></span><span class="on"></span><span></span>
+                  <span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span>
+                </div>
+                <code class="viz-event__req">POST /api/bookings <b>201</b></code>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">06</span><span class="card__tag">College project</span></div>
+              <h3 class="card__title">EventPlanner</h3>
+              <p class="card__desc">
+                A booking management system with a Java REST backend for bookings, registration and event management on a
+                normalized PostgreSQL schema, plus 15+ endpoints covered by Postman collections for edge cases and errors.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Java</li><li>REST</li><li>PostgreSQL</li><li>Postman</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/EventPlanner" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- CI/CD -->
+          <article class="card card--cicd" data-tilt>
+            <div class="card__visual" aria-hidden="true">
+              <div class="viz viz--cicd">
+                <div class="viz-cicd__stages">
+                  <span>build</span><i></i><span>test</span><i></i><span>archive</span>
+                </div>
+                <div class="viz-cicd__log"><code>[pipeline] BUILD SUCCESS</code></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__top"><span class="card__idx">07</span><span class="card__tag">DevOps</span></div>
+              <h3 class="card__title">CI/CD Pipeline Automation</h3>
+              <p class="card__desc">
+                Multi-stage Jenkins pipelines that build, test and archive artifacts on every commit with JUnit reporting,
+                so each change is validated without manual steps.
+              </p>
+              <ul class="chips" aria-label="Technologies">
+                <li>Jenkins</li><li>Maven</li><li>JUnit</li><li>Docker</li>
+              </ul>
+              <a class="card__link" data-cursor="Code" href="https://github.com/AhmadElhawwary/Task-4-Cloud" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <a class="card card--more" href="https://github.com/AhmadElhawwary" target="_blank" rel="noopener" data-cursor="GitHub">
+            <span class="card--more__label">More on GitHub</span>
+            <span class="card--more__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience" aria-labelledby="exp-title">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2 class="section__title" id="exp-title" data-reveal-title>Experience</h2>
+      </div>
+      <div class="timeline">
+        <svg class="timeline__line" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 2 100"><line x1="1" y1="0" x2="1" y2="100"/></svg>
+        <article class="job" data-reveal>
+          <span class="job__dot" aria-hidden="true"></span>
+          <div class="job__head">
+            <h3 class="job__role">Junior Software Developer</h3>
+            <p class="job__co">IG Tech</p>
+            <p class="job__date">Nov 2026 – Present</p>
+          </div>
+          <ul class="job__list">
+            <li>Develop FULK end to end: an Arabic, right-to-left adaptive learning web app for primary school students (grades 1–6).</li>
+            <li>Built the admin content pipeline that turns national school textbooks into lessons and question banks: LLM-drafted content, cross-checked across several models, then reviewed, approved and bulk-imported.</li>
+            <li>Implemented a PIN-protected parent space with per-skill progress, Clerk authentication with enforced password rules, and read-aloud explanations using on-device text-to-speech.</li>
+            <li>Run the staging environment on self-managed infrastructure and deliver weekly status reports to the product owner ahead of a pilot with families.</li>
+          </ul>
+        </article>
+        <article class="job" data-reveal>
+          <span class="job__dot" aria-hidden="true"></span>
+          <div class="job__head">
+            <h3 class="job__role">Software Engineering Intern</h3>
+            <p class="job__co">Siemens EDA · Solido Design Environment</p>
+            <p class="job__date">Jun 2025 – Aug 2025</p>
+          </div>
+          <ul class="job__list">
+            <li>Automated QA regression workflows in Python across 700+ test cases in a CI/CD pipeline, cutting manual triage time by more than 50%.</li>
+            <li>Designed and shipped a PyQt5 desktop tool for failure analysis, adopted by 10+ QA engineers across Egypt and Canada.</li>
+            <li>Created a centralized Squish failure dashboard with one-click self-healing fixes, removing 5+ hours of manual debugging per sprint.</li>
+            <li>Identified and resolved 30+ recurring failure types across test scripts and backend logic, reducing flaky tests.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="section__head">
+        <span class="section__num">04</span>
+        <h2 class="section__title" id="skills-title" data-reveal-title>Skills</h2>
+      </div>
+      <div class="skills__layout">
+        <div class="sphere" aria-hidden="true" data-cursor="Drag">
+          <div class="sphere__stage"></div>
+        </div>
+        <div class="skills__groups">
+          <div class="skill-group" data-reveal>
+            <h3>Languages</h3>
+            <ul><li>Python</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>C++</li><li>C#</li><li>Dart</li></ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Web &amp; backend</h3>
+            <ul><li>Django</li><li>Django REST Framework</li><li>Flask</li><li>REST APIs</li><li>Clerk</li><li>PyQt5</li><li>Flutter</li><li>RTL / Arabic UI</li></ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Testing &amp; QA</h3>
+            <ul><li>Squish</li><li>JUnit</li><li>Postman</li><li>Regression testing</li><li>ISTQB CTFL v4</li></ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>AI &amp; data</h3>
+            <ul><li>LLM APIs (Claude)</li><li>Phi-3 fine-tuning</li><li>Hugging Face</li><li>scikit-learn</li><li>NLP pipelines</li></ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>Databases</h3>
+            <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Firebase</li></ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h3>DevOps &amp; tools</h3>
+            <ul><li>Git &amp; GitHub</li><li>Jenkins</li><li>Maven</li><li>Docker</li><li>Podman</li><li>Linux (RHEL)</li><li>Tailscale</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="certs">
+        <article class="cert" data-tilt data-reveal>
+          <span class="cert__kicker">Certification · 2025</span>
+          <h3>ISTQB® Certified Tester, Foundation Level (CTFL v4)</h3>
+        </article>
+        <article class="cert" data-tilt data-reveal>
+          <span class="cert__kicker">Red Hat training · 2024–25</span>
+          <h3>DO188 Containers with Podman · AD183 Java EE · RH124 System Administration</h3>
+        </article>
+        <article class="cert" data-tilt data-reveal>
+          <span class="cert__kicker">Languages</span>
+          <h3>Arabic (native) · English (fluent) · German (beginner)</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__flood" aria-hidden="true"></div>
+      <div class="contact__inner">
+        <span class="section__num">05</span>
+        <h2 class="contact__title" id="contact-title">
+          <span class="sr-only">Let's build something.</span>
+          <span aria-hidden="true">
+            <span class="contact__line" data-wave>Let's build</span>
+            <span class="contact__line contact__line--accent" data-wave>something.</span>
+          </span>
+        </h2>
+        <p class="contact__lede">Open to software engineering, QA automation and AI roles, remote or relocation.</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary btn--big" href="mailto:ahmed.elhawary.net@gmail.com" data-magnetic data-cursor="Email">
+            <span>ahmed.elhawary.net@gmail.com</span>
+          </a>
+          <button class="btn btn--ghost copy" type="button" data-copy="ahmed.elhawary.net@gmail.com" data-magnetic>
+            <span class="copy__text">Copy email</span>
+          </button>
+        </div>
+        <ul class="socials">
+          <li><a href="https://github.com/AhmadElhawwary" target="_blank" rel="noopener" data-magnetic><span>GitHub</span></a></li>
+          <li><a href="https://www.linkedin.com/in/ahmad-elhawwary" target="_blank" rel="noopener" data-magnetic><span>LinkedIn</span></a></li>
+          <li><a href="assets/Ahmad_Elhawwary_Resume.pdf" target="_blank" rel="noopener" data-magnetic><span>Resume</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span data-year>2026</span> Ahmad Elhawwary</span>
+    <span>Designed &amp; built from scratch</span>
+    <a href="#top" class="footer__top" data-magnetic>Back to top ↑</a>
+  </footer>
+
+  <p class="sr-only" aria-live="polite" data-live></p>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/SplitText.min.js" defer></script>
+  <script src="assets/vendor/ScrambleTextPlugin.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/shader.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
