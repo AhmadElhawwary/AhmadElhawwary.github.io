@@ -855,3 +855,16 @@ html:not(.js) .sphere { display: none; }
 .viz-th__req { position: absolute; bottom: 0.9rem; left: 1rem; font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); }
 .viz-th__req b { color: var(--lime); }
 @media (max-width: 640px) { .viz-th__seats { grid-template-columns: repeat(8, 20px); } .viz-th__seats span { height: 18px; } }
+
+/* Sanad card */
+.viz--sanad { background: radial-gradient(80% 90% at 80% 20%, rgba(73, 214, 255, 0.12), transparent 60%), #0d0f12; }
+.viz-sn__chat { position: relative; display: flex; flex-direction: column; gap: 0.45rem; width: min(88%, 340px); margin-bottom: 1.4rem; }
+.viz-sn__chat span { padding: 0.45rem 0.7rem; border-radius: 10px; border: 1px solid var(--line-2); font-size: 0.8rem; line-height: 1.5; color: var(--text); transition: transform 0.5s var(--ease); }
+.viz-sn__q { align-self: flex-end; background: rgba(233, 238, 244, 0.04); }
+.viz-sn__a { align-self: flex-start; background: rgba(73, 214, 255, 0.06); border-color: rgba(73, 214, 255, 0.35) !important; }
+.viz-sn__a mark { background: rgba(182, 255, 59, 0.22); color: var(--text); border-radius: 3px; padding: 0 2px; }
+.viz-sn__a sup { color: var(--cyan); font-family: var(--f-mono); }
+.viz-sn__a--no { font-family: var(--f-mono); font-size: 0.7rem !important; color: var(--muted) !important; background: transparent; border-style: dashed !important; }
+.card:hover .viz-sn__a { transform: translateX(4px); }
+.viz-sn__score { position: absolute; bottom: 0.9rem; left: 1rem; font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); }
+.viz-sn__score b { color: var(--lime); }
